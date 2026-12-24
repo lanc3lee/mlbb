@@ -21,8 +21,10 @@ Will pay you using paynow (in SG) or via bank transfer (WISE) if you are in Mala
 
 ------
 
-Terms & Conditions:
+**Terms & Conditions:**
 
 1) First payout will be after five games
 2) score a winrate of 75% or better to keep going (i.e. win 3 out of every 4 games)
-3) play as Trio or 5-man with memepapa & players in our [telegram](https://t.me/MLbond) / discord community (you can get your own teammates to join too)
+   voice chat via [discord]()  or in-game chat is optional
+   we lower the winrate requirement to 65% if you would do voice chats with us
+3) play as Trio or 5-man with memepapa & players in our [telegram](https://t.me/MLbond) / [discord]() community (you can get your own teammates to join too)

@@ -15,7 +15,7 @@ Mythic Immortal (100 stars & above) S$1.50 sgd per victory.
 
 Let's build a competitive team around you, and aim to win tournament games. 
 
-To get started, whatsapp https://wa.me/memepapa 
+To get started, whatsapp +65 9077 8070
 or connect via telegram https://t.me/memepapa
 
 Will pay you using paynow (in SG) or via bank transfer (WISE) if you are in Malaysia or Indonesia

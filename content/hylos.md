@@ -1,9 +1,9 @@
 ---
-title: Global Hylos to team up
+title: Team up with Global Hylos
 ---
 Are you a global ranked player too? 
 
-Let's team up together to push our global rankings. 
+Let's team to push our global rankings. 
 I'm Lance Lee (memepapa) who main Hylos as a roamer. Able to play meta roamer heroes too. 
 
 ![[mlbb-global-hylos-79.jpg]]

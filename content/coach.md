@@ -35,3 +35,18 @@ pls [whatsapp +65 9077 8070](https://wa.me/6590778070)
 or ask via telegram https://t.me/memepapa
 
 -------------
+
+If you are looking for a coach too, consider LY4
+
+**Meet Coach LY4**
+
+Lim "Ly4ly4ly4" Yang is a Singaporean MLBB coach and former pro who played gold lane for Bigetron Singapore and jungle for RSG Singapore. 
+
+His titles as a player include MPL Malaysia/Singapore Seasons 1 and 5, and MPL Singapore Season 3. 
+
+He has since coached MPL teams such as Impact Gaming, Absolute Zero, and now offers training through LY4 Academy. 
+
+Besides coaching, LY4 also runs a diamonds and game credits business at 
+https://ly4mart.com
+
+![[LY4-academy.jpg]]

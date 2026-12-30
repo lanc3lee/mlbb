@@ -1,7 +1,7 @@
 ---
-title: BOND to Win
+title: Esports
 ---
-**Build your team. BOND. Win.**
+**Build your team. BOND to Win.**
 
 BOND began with a father and son bonding over Mobile Legends. 
 It grew into a Singapore Telegram community of 830+ players, with meetups and biweekly tournaments in 2025. Now we're bringing it back.

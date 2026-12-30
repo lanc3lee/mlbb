@@ -1,7 +1,7 @@
 ---
-title: Coaches Wanted for Mobile Legends esports (Singapore)
+title: Coaches Wanted!
 ---
-**Coaches wanted: build teams with us**
+**Coaches wanted for Mobile Legends Esports (Singapore)**
 
 I'm Lance Lee (memepapa), founder of BOND, a Singapore Mobile Legends community of 850+ players on Telegram. 
 I started it around a game I bond over with my son, and now I want to help our players compete.
